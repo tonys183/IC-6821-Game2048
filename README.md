@@ -1,17 +1,17 @@
-# IC-6821 — Diseño de Software
+# IC-6821 — Software Design
 
 <p align="center">
   <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=plastic&logo=openjdk&logoColor=white">
   <img alt="Gradle" src="https://img.shields.io/badge/Gradle-02303A?style=plastic&logo=gradle&logoColor=white">
-  <a href="LICENSE"><img alt="Licencia GPL-3.0" src="https://img.shields.io/github/license/tonys183/IC-6821-Juego2048?style=plastic&label=Licencia&logo=opensourceinitiative&logoColor=white"></a>
+  <a href="LICENSE"><img alt="License GPL-3.0" src="https://img.shields.io/github/license/tonys183/IC-6821-Juego2048?style=plastic&label=License&logo=opensourceinitiative&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="#juego-2048">Juego 2048</a> · <a href="app/">Código</a>
+  <a href="#2048-game">2048 Game</a> · <a href="app/">Code</a>
 </p>
 
-## Juego 2048
+## 2048 Game
 
-Implementación del juego 2048 en Java. El jugador desplaza las fichas del tablero y combina valores iguales para aumentar su puntuación y alcanzar la ficha 2048.
+Implementation of the game 2048 in Java. The player moves the tiles on the board and combines equal values to increase their score and reach the 2048 tile.
 
-El proyecto organiza el tablero, las fichas y la interacción del juego mediante clases, aplicando programación orientada a objetos. Incluye código fuente, pruebas y configuración de Gradle.
+The project uses classes to organize the board, tiles, and game interactions, applying object-oriented programming. It includes source code, tests, and Gradle configuration.
